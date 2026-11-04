@@ -1,6 +1,6 @@
-# Ian Sebastián Olave Guzmán — Undergraduate Researcher, Systems Engineering
+# Ian Sebastián Olave Guzmán — Undergraduate Researcher, Computer Systems Engineering
 
-TecNM Colima · 7th semester · Research focus: on-device ML, systems, scientific computing · Goal: Summer Research 2027 →  PhD in machine learning applied to real-world problems
+TecNM Colima · Expected graduation 2028 · Research focus: on-device ML, systems, scientific computing · Goal: Summer Research 2027 → PhD in machine learning applied to real-world problems
 
 ## Research interests
 
@@ -8,14 +8,14 @@ Efficient ML for edge devices, data pipelines, field-ready tools for health and 
 
 ## Featured projects
 
-- [`neurovix`](https://github.com/IanOlave0/neurovix) — On-device facial asymmetry quantification for early stroke triage support (Python, MediaPipe, OpenCV, pytest). *Research prototype, not a medical device.*
+- [`neurovix`](https://github.com/IanOlave0/neurovix) — On-device facial asymmetry quantification for early stroke triage support (Python, MediaPipe, OpenCV, pytest). 36 tests; pilot on 80 frames with synthetic asymmetry. [Demo](https://youtu.be/-PTMb1_zJOQ). *Research prototype, not a medical device.*
 - [`agroscanner`](https://github.com/IanOlave0/agroscanner) — Offline-first Expo app for phytosanitary crop disease detection in Colima (TypeScript, Supabase). *On-device ML module (MobileNetV3) in progress.*
 
 ## Education & Training
 
 - Supervised Machine Learning: Regression and Classification — DeepLearning.AI / Stanford (A. Ng), Coursera — Completed Oct 2026 — [Certificate](https://www.coursera.org/account/accomplishments/records/EUPQ0SN3OL8V)
 - Machine Learning Specialization — In progress (1/3 courses), 2026
-- English — Fluent (official certification planned early 2027)
+- English — Technical reading and writing (B1+/B2 estimated); official certification planned early 2027
 
 ## Awards
 
@@ -24,7 +24,7 @@ Efficient ML for edge devices, data pipelines, field-ready tools for health and 
 
 ## Education
 
-B.Sc. Systems Engineering, TecNM — Instituto Tecnológico de Colima, 2023–2028 (expected)
+B.Eng. in Computer Systems Engineering, TecNM — Instituto Tecnológico de Colima, 2023–2028 (expected)
 
 ## Contact
 
