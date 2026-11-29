@@ -4,18 +4,18 @@ TecNM Colima · Expected graduation 2028 · Research focus: on-device ML, system
 
 ## Research interests
 
-Efficient ML for edge devices, data pipelines, field-ready tools for health and agriculture.
+Efficient ML for edge devices, reliable evaluation of ML under dataset confounders and domain shift, field-ready tools for health and agriculture.
 
 ## Featured projects
 
-- [`neurovix`](https://github.com/IanOlave0/neurovix) — On-device facial asymmetry quantification for early stroke triage support (Python, MediaPipe, OpenCV, pytest). 36 tests; pilot on 80 frames with synthetic asymmetry. [Demo](https://youtu.be/-PTMb1_zJOQ). *Research prototype, not a medical device.*
+- [`neurovix`](https://github.com/IanOlave0/neurovix) — On-device facial asymmetry measurement for stroke-triage research (Python, MediaPipe, OpenCV, pytest). 36 tests; landmark robustness pilot (one subject, 80 frames, synthetic asymmetry); 18-note literature review with a measurement-vs-diagnosis scope. [Demo](https://youtu.be/-PTMb1_zJOQ). *Research prototype, not a medical device.*
 - [`agroscanner`](https://github.com/IanOlave0/agroscanner) — Offline-first Expo app for phytosanitary crop disease detection in Colima (TypeScript, Supabase). *On-device ML module (MobileNetV3) in progress.*
 
 ## Education & Training
 
 - Supervised Machine Learning: Regression and Classification — DeepLearning.AI / Stanford (A. Ng), Coursera — Completed Oct 2026 — [Certificate](https://www.coursera.org/account/accomplishments/records/EUPQ0SN3OL8V)
 - Machine Learning Specialization — In progress (1/3 courses), 2026
-- English — Fluent (official certification planned early 2027)
+- English — Professional working proficiency (official certification planned early 2027)
 
 ## Awards
 
@@ -24,7 +24,7 @@ Efficient ML for edge devices, data pipelines, field-ready tools for health and 
 
 ## Education
 
-B.Eng. in Computer Systems Engineering, TecNM — Instituto Tecnológico de Colima, 2023–2028 (expected)
+B.Eng. in Computer Systems Engineering, TecNM — Instituto Tecnológico de Colima, 2022–2028 (expected)
 
 ## Contact
 
