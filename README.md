@@ -8,7 +8,7 @@ Efficient ML for edge devices, reliable evaluation of ML under dataset confounde
 
 ## Featured projects
 
-- [`neurovix`](https://github.com/IanOlave0/neurovix) — On-device facial asymmetry measurement for stroke-triage research (Python, MediaPipe, OpenCV, pytest). 36 tests; landmark robustness pilot (one subject, 80 frames, synthetic asymmetry); 18-note literature review with a measurement-vs-diagnosis scope. [Demo](https://youtu.be/-PTMb1_zJOQ). *Research prototype, not a medical device.*
+- [`neurovix`](https://github.com/IanOlave0/neurovix) — On-device facial asymmetry measurement for stroke research (Python, MediaPipe, OpenCV, pytest). 36 tests; landmark robustness pilot (one subject, 80 frames, synthetic asymmetry); 18-source literature review. Redirected from ambulance triage to post-stroke facial recovery after a field interview; next: a test-retest reliability study. [Demo](https://youtu.be/-PTMb1_zJOQ). *Research prototype, not a medical device.*
 - [`agroscanner`](https://github.com/IanOlave0/agroscanner) — Offline-first Expo app for phytosanitary crop disease detection in Colima (TypeScript, Supabase). *On-device ML module (MobileNetV3) in progress.*
 
 ## Education & Training
