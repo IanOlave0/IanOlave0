@@ -15,7 +15,7 @@ Efficient ML for edge devices, reliable evaluation of ML under dataset confounde
 
 - Supervised Machine Learning: Regression and Classification — DeepLearning.AI / Stanford (A. Ng), Coursera — Completed Oct 2026 — [Certificate](https://www.coursera.org/account/accomplishments/records/EUPQ0SN3OL8V)
 - Machine Learning Specialization — In progress (1/3 courses), 2026
-- English — Professional working proficiency (official certification planned early 2027)
+- English — IELTS Academic 7.5 (CEFR C1, Dec 2026)
 
 ## Awards
 
